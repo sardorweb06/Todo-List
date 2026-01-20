@@ -112,3 +112,32 @@ ul li span {
 ul li span:hover {
     background: #edeef0;
 }
+
+@media (max-width: 600px) {
+    .todo-app {
+        padding: 30px 20px 60px;
+        margin: 50px auto 20px;
+    }
+
+    button {
+        padding: 14px 40px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 404px) {
+    .todo-app h2 {
+        font-size: 20px;
+    }
+
+    .todo-app h2 img {
+        width: 25px;
+    }
+}
+
+@media (max-width: 350px) {
+    button {
+        padding: 12px 30px;
+        font-size: 12px;
+    }
+}

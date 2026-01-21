@@ -13,7 +13,7 @@ function addTask() {
     span.textContent = `\u00d7`;
     li.appendChild(span);
   }
-  input.valaue = "";
+  input.value = " ";
   saveDate();
 }
 

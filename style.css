@@ -19,6 +19,8 @@
     margin: 100px auto 20px;
     padding: 40px 30px 70px;
     border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(216, 58, 40, 0.823);
+    opacity: box-shadow 0.9;
 }
 
 .todo-app h2 {
@@ -44,7 +46,8 @@
 }
 
 input {
-    flex: 1;
+    /* flex: 1; */
+    width: 100%;
     border: none;
     outline: none;
     background: transparent;
@@ -61,7 +64,9 @@ button {
     font-size: 16px;
     cursor: pointer;
     border-radius: 40px;
+    box-shadow: 3px 2px 5px rgba(202, 25, 5, 0.823);
 }
+
 
 ul li {
     list-style: none;
@@ -125,6 +130,25 @@ ul li span:hover {
     }
 }
 
+@media (max-width:401px) {
+    .row {
+        padding-left: 5px;
+    }
+
+    .todo-app {
+        padding: 30px 10px 60px;
+    }
+
+    input {
+        padding-right: 0px;
+    }
+
+    button {
+        padding: 14px 30px;
+        font-size: 15px;
+    }
+}
+
 @media (max-width: 404px) {
     .todo-app h2 {
         font-size: 20px;
@@ -138,6 +162,6 @@ ul li span:hover {
 @media (max-width: 350px) {
     button {
         padding: 12px 30px;
-        font-size: 12px;
+        font-size: 15px;
     }
 }
